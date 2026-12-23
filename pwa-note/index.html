@@ -26,6 +26,15 @@
       </div>
       <textarea id="note" rows="5" placeholder="Что важно запомнить?"></textarea>
     </section>
+    <section aria-labelledby="calcTitle">
+      <h2 id="calcTitle">Квадрат числа</h2>
+      <form id="calc">
+        <label for="number">Число</label>
+        <input id="number" type="number" value="7" min="-46340" max="46340" required>
+        <button id="square" disabled>Вычислить квадрат (Wasm)</button>
+        <output for="number" id="result"></output>
+      </form>
+    </section>
   </main>
 </body>
 </html>

@@ -20,3 +20,14 @@ textarea { width: 100%; display: block; margin-top: 14px; resize: vertical; min-
   header img { width: 32px; height: 32px; }
   .row { gap: 6px; }
 }
+button { background: #503999; color: #fff; font: 600 15px "Segoe UI", sans-serif; padding: 11px 16px; border: 0; border-radius: 9px; cursor: pointer; min-height: 44px; }
+button:hover { background: #3a267c; }
+button:disabled { opacity: .65; cursor: default; }
+form { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 15px; }
+form label { font-size: 15px; font-weight: 400; }
+input { width: 106px; padding: 9px; }
+output { color: #442b8b; font-size: 20px; font-weight: 650; }
+@media (max-width: 520px) {
+  input { flex: 1; }
+  button { width: 100%; }
+}

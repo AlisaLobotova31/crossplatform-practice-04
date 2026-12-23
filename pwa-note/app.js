@@ -30,3 +30,21 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./service-worker.js')
     .catch(() => { byId('network').textContent = 'Офлайн-режим недоступен'; });
 }
+
+// Задание 4. Загрузка двоичного модуля и вызов его экспорта
+async function loadSquare() {
+  const response = await fetch('./function.wasm');
+  if (!response.ok) throw new Error('Модуль недоступен');
+  const bytes = await response.arrayBuffer();
+  const { instance } = await WebAssembly.instantiate(bytes);
+  byId('square').disabled = false;
+  byId('calc').addEventListener('submit', event => {
+    event.preventDefault();
+    const x = byId('number').valueAsNumber;
+    byId('result').textContent = x + '² = ' + instance.exports.square(x);
+  });
+}
+
+loadSquare().catch(() => {
+  byId('result').textContent = 'Не удалось загрузить функцию';
+});
