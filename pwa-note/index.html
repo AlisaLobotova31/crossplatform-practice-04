@@ -78,6 +78,10 @@ window.addEventListener('online', showNetwork);
 window.addEventListener('offline', showNetwork);
 showNetwork();
 
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./service-worker.js')
+    .catch(() => { byId('network').textContent = 'Офлайн-режим недоступен'; });
+}
   </script>
 </body>
 </html>
