@@ -19,5 +19,22 @@
       "sizes": "512x512",
       "type": "image/png"
     }
+  ],
+  "description": "Текст с автосохранением, отдельная копия и расчет квадрата числа без сети.",
+  "screenshots": [
+    {
+      "src": "desktop.png",
+      "sizes": "1160x726",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Заметка в окне компьютера"
+    },
+    {
+      "src": "mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Заметка на телефоне"
+    }
   ]
 }
