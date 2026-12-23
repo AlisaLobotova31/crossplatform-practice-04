@@ -25,6 +25,11 @@
         <span id="draft" role="status">Автосохранение</span>
       </div>
       <textarea id="note" rows="5" placeholder="Что важно запомнить?"></textarea>
+      <div class="row backup">
+        <button id="save" type="button" disabled>Сохранить в IndexedDB</button>
+        <span id="dbStatus" role="status">Открытие базы</span>
+      </div>
+      <p id="copy" hidden></p>
     </section>
     <section aria-labelledby="calcTitle">
       <h2 id="calcTitle">Квадрат числа</h2>

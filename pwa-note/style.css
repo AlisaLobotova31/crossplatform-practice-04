@@ -31,3 +31,8 @@ output { color: #442b8b; font-size: 20px; font-weight: 650; }
   input { flex: 1; }
   button { width: 100%; }
 }
+.backup { margin-top: 16px; }
+#dbStatus { font-size: 15px; color: #50456d; }
+#copy { border-left: 3px solid #8a75ce; background: #f6f3ff; border-radius: 0 8px 8px 0; margin: 14px 0 0; padding: 10px 14px; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 135px; overflow: auto; }
+#square { color: #442b8b; background: #ede8fd; }
+#square:hover { background: #e2dafb; }

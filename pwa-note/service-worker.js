@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pwa-note-v3';
+const CACHE_NAME = 'pwa-note-v4';
 const ASSETS = ['./', './manifest.json', './icon.png',
   './icon-512.png', './style.css', './app.js', './function.wasm'];
 
