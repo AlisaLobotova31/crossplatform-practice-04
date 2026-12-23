@@ -1,5 +1,6 @@
-const CACHE_NAME = 'pwa-note-v1';
-const ASSETS = ['./', './manifest.json', './icon.png'];
+const CACHE_NAME = 'pwa-note-v2';
+const ASSETS = ['./', './manifest.json', './icon.png',
+  './icon-512.png', './style.css', './app.js'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME)
